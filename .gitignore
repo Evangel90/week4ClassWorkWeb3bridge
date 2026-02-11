@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+lib/
+
+# Compilation artifacts
+artifacts/
+cache/
+out/
+
+# Environment variables
+.env
+
+# Testing
+typechain/
+typechain-types/
+coverage/
+coverage.json
+
+# Hardhat files
+cache/
+artifacts/
+
+# Forge/Foundry files
+/broadcast
+/cache
+/out
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
